@@ -9,7 +9,7 @@ Portfolio: [james-no.github.io](https://james-no.github.io)
 ### Featured Projects
 
 **[Task Mentor](https://github.com/james-no/task-mentor)**  
-Four-person team web app where students book mentors for mock interviews, resume reviews, and career advice. I built the backend: PostgreSQL schema, service layer, and 7 REST API endpoints with secure image upload. I also tested the app before release, fixed a deployment failure, and wrote the final README. Deployed on Render and Netlify.  
+Four-person team web app where students book mentors for mock interviews, resume reviews, and career advice. I built the database layer, service layer, and task API (7 REST endpoints with secure image upload). I also tested the app before release, fixed a deployment failure, and wrote the final README. Deployed on Render and Netlify.  
 `Java` `Spring Boot` `PostgreSQL` `REST APIs`
 
 **[Open Energy Dashboard](https://github.com/james-no/OED)**  
