@@ -28,7 +28,7 @@ Personal tool that checks retailer inventory for new product drops and sends Dis
 
 ### Skills
 
-`Python` `JavaScript` `SQL` `PostgreSQL` `Azure OpenAI` `Docker` `Git`
+`Java` `Python` `JavaScript` `SQL` `PostgreSQL` `Spring Boot` `Azure OpenAI` `Docker` `Git`
 
 ---
 
